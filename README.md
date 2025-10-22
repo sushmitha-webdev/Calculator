@@ -52,3 +52,56 @@ Prevents division by zero
 
 Handles invalid input gracefully
 
+🚀 Run in Eclipse - Quick Guide
+1. Create Project
+text
+File → New → Java Project
+Name: JavaCalculator
+
+Click "Finish"
+
+2. Create Class
+Right-click src folder
+
+text
+New → Class
+Name: Calculator
+
+✅ Check "main method"
+
+Click "Finish"
+
+3. Add Code
+Copy-paste your calculator code
+
+Save (Ctrl + S)
+
+4. Run 🎯
+Click Green Run Button ▶️
+
+Or press Ctrl + F11
+
+5. Use Calculator
+Type numbers in Console at bottom
+
+Follow menu prompts
+
+Enter 5 to exit
+
+
+Other Java Execution Tools:
+
+🔧 Development
+IntelliJ IDEA ,NetBeans, VS Code
+
+💻 Command Line
+Terminal/CMD
+
+🌐 Online
+JDoodle, Replit
+
+🛠️ Build Tools
+Maven, Gradle
+
+Need: JDK + Any text editor 🎯
+
